@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lenovo Page Website</title>
+
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: Arial, sans-serif;
+            scroll-behavior: smooth;
+            background-color: rgb(71, 7, 7);
+            color: #ffffff;
+        }
+
+        /* HEADER */
+        header {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background-color: rgb(164, 23, 23);
+            padding: 15px 0;
+            text-align: center;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            z-index: 1000;
+        }
+        header a {
+            color: #ffffff;
+            text-decoration: none;
+            margin: 0 20px;
+            font-weight: bold;
+            font-size: 18px;
+            transition: 0.3s;
+        }
+        header a:hover {
+            color: #cf0e0e;
+        }
+
+        /* HERO SECTION */
+        .hero {
+            height: 90vh;
+            background-image: url(bg.jpg);
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding-top: 70px;
+        }
+        .hero h1 {
+            background: rgb(255, 0, 0);
+            padding: 20px 40px;
+            border-radius: 10px;
+            font-size: 48px;
+            color: #ffffff;
+            animation: fadeIn 2s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* SECTIONS */
+        section {
+            padding: 80px 20px;
+            max-width: 1100px;
+            margin: auto;
+        }
+        h2 {
+            color: #ffffff;
+            margin-bottom: 20px;
+            font-size: 32px;
+        }
+
+        /* ABOUT */
+        .about img {
+            width: 280px;
+            border-radius: 12px;
+            margin-bottom: 20px;
+        }
+
+        /* PRODUCTS */
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: rgb(81, 53, 53);
+            padding: 15px;
+            border-radius: 12px;
+            border: 1px solid #3e0000;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+        .card:hover {
+            transform: scale(1.05);
+        }
+        .card img {
+            width: 100%;
+            border-radius: 10px;
+        }
+        .card h3 {
+            margin: 10px 0;
+        }
+
+        /* FORMS */
+        form {
+            max-width: 450px;
+            background: white;
+            padding: 20px;
+            margin: auto;
+            border-radius: 12px;
+            border: 1px solid #1e4da1;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+        }
+        input, textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0 20px;
+            border: 1px solid #2d0a0a;
+            border-radius: 6px;
+        }
+        button {
+            background-color: #1e4da1;
+            color: white;
+            padding: 12px 18px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            width: 100%;
+            font-size: 16px;
+        }
+        button:hover {
+            background-color: #163a78;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #000;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        footer p {
+            margin-top: 10px;
+        }
+
+        /* RESPONSIVE */
+        @media(max-width: 600px){
+            .hero h1 { font-size: 32px; }
+        }
+        /* ACTIVE TAB */
+        header a.active {
+            color: white;
+            background-color: #1e4da1;
+            padding: 8px 15px;
+            border-radius: 5px;
+        }
+
+    </style>
+</head>
+<body>
+
+<header>
+    <a href="#about">About</a>
+    <a href="#products">Products</a>
+    <a href="#order">Order</a>
+    <a href="#contact">Contact Us</a>
+</header>
+
+<!-- HERO -->
+<div class="hero">
+    <h1>Welcome to Lenovo</h1>
+</div>
+
+<!-- ABOUT SECTION -->
+<section id="about" class="about">
+    <h2>About Lenovo</h2>
+    <img src="store.png" alt="Store Photo">
+    <p>
+        Lenovo is a global technology company known for its personal computers, which has expanded into "smarter technology for all," including client, edge, cloud, and network solutions.
+    </p>
+</section>
+
+<!-- PRODUCTS SECTION -->
+<section id="products">
+    <h2>Our Best Sellers</h2>
+
+    <div class="products-grid">
+        <div class="card">
+            <img src="first product.avif" alt="Laptop">
+            <h3>ThinkPad T14 Gen 5 (14″ Intel)</h3>
+            <p>₱70,503.60</p>
+        </div>
+        <div class="card">
+            <img src="2nd product.avif" alt="Desktop">
+            <h3>IdeaCentre AIO i (24", Gen 9)</h3>
+            <p>₱37,176.44</p>
+        </div>
+        <div class="card">
+            <img src="thirdproduct.avif" alt="Tablet">
+            <h3>Lenovo Tab</h3>
+            <p>₱7,640.67</p>
+        </div>
+        <div class="card">
+            <img src="fourthproduct.avif" alt="Accessories">
+            <h3>Lenovo USB-C Slim Travel Dock</h3>
+            <p>₱2,799.00</p>
+        </div>
+        <div class="card">
+            <img src="fifthproduct.avif" alt="Gaming">
+            <h3>Kids Outfit SetLegion Go S</h3>
+            <p>₱38,597.07</p>
+        </div>
+        <div class="card">
+            <img src="lastproduct.avif" alt="Television">
+            <h3>Cozyla 32" 4K Portable Smart Tablet TV - White</h3>
+            <p>₱55,249.05</p>
+        </div>
+    </div>
+</section>
+
+<!-- ORDER SECTION -->
+<section id="order">
+    <h2>Order Now</h2>
+    <form>
+        <label>Name:</label>
+        <input type="text" placeholder="Your Name" required>
+
+        <label>Product:</label>
+        <input type="text" placeholder="Product Name" required>
+
+        <label>Quantity:</label>
+        <input type="number" min="1" required>
+
+        <button type="submit">Submit Order</button>
+    </form>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <h2>Contact Us</h2>
+    <form>
+        <label>Email:</label>
+        <input type="email" placeholder="Your Email" required>
+
+        <label>Message:</label>
+        <textarea rows="4" placeholder="Write your message" required></textarea>
+
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+<footer>
+    <h3>Lenovo Philippines</h3>
+    <p>Follow us on social media | © 2025 Lenovo</p>
+</footer>
+
+</body>
+</html>
